@@ -14,7 +14,7 @@ Edit `index.html` for the homepage or the `index.html` file inside `pi`, `people
 
 `styles.css` controls the shared layout and `site.js` handles mobile navigation and search. Search reads the current page files, so text updates do not require a separate index. Site images and fonts live under `assets/`. The outreach video and linked resources such as the CV, course sites, and paper PDFs use their public URLs.
 
-The publication thumbnails for Generative Quanta Color Imaging, Polarization Multi-Image Synthesis, Raycast Calibration, and the FLAT Dataset come from the original website asset folder. The MetaSpectra+ thumbnail uses the image-formation diagram from the project page because the Google Sites image download was incomplete. [MetaSpectra+ project](https://meta-imaging.qiguo.org/)
+The publication thumbnails are saved locally from the published Google Sites pages.
 
 To make a change with AI, open this repository in your coding agent and point it to the page and content you want to edit. Preview the result before committing.
 
