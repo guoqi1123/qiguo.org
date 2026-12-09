@@ -241,8 +241,35 @@ h3, h4 {
 .page-index .hero + .content-section { padding-top: 39px; }
 .page-index .hero + .content-section + .content-section { padding-top: 30px; }
 
+.page-publication { --publication-highlight: #fff2d3; }
 .page-publication .content-section--wide { padding-block: 34px 23px; }
 .page-publication .content-section--wide:first-of-type { padding-block: 32px; }
+
+.publication-key {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+}
+
+.publication-key p { margin: 0; }
+
+.publication-highlight-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.publication-highlight-legend::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border: 1px solid #9e803d;
+  border-radius: 2px;
+  background: var(--publication-highlight);
+}
+
+.publication-entry--highlighted { background: var(--publication-highlight); }
 
 .content-image {
   display: block;
